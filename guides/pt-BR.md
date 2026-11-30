@@ -7,6 +7,10 @@ prateleiras, retomada da reprodução, histórico e lista para assistir mais
 tarde. Tudo pelo controle remoto. O TeleShelf usa a API do Telegram e é um
 aplicativo independente e não oficial, sem vínculo ou endosso do Telegram.
 
+**Voltar a um canal (0.67.0)**
+
+Os canais e grupos mantêm a ordem na tela inicial. Voltar leva ao vídeo que você abriu ou ao que passou a ocupar o mesmo lugar. Se a opção de ocultar vídeos assistidos esvaziar a fileira, o cartão Mais ainda abre o canal ou grupo.
+
 **Limpeza automática do cache (0.66.7)**
 
 A limpeza automática do cache agora inclui miniaturas, outras mídias baixadas e arquivos descartáveis do aplicativo, não apenas vídeos. A reprodução ativa e os dados da conta continuam protegidos.
@@ -67,11 +71,11 @@ Atualizamos a reprodução de vídeos e a decodificação de áudio AC3, E-AC3 e
 
 **Foco nos comentários (0.62.3):** A borda de seleção dos comentários fica totalmente visível, inclusive no primeiro e no último comentário e após rolar a lista.
 
-**[Baixar TeleShelf Pro 0.66.7 · compilação 101](https://github.com/nimec77/teleshelf-pro/releases/latest/download/teleshelf-pro.apk)** · **Código do Downloader: 6320340**
+**[Baixar TeleShelf Pro 0.67.0 · compilação 102](https://github.com/nimec77/teleshelf-pro/releases/latest/download/teleshelf-pro.apk)** · **Código do Downloader: 6320340**
 
 SHA-256 do APK:
 ```text
-eb9376b500592151435204d9ef8faf507ab2e3c44332ba559a7d37137a202015
+17cdf997ea91f1a4bdb113b8ec80ce5e53ae97e29c50b1c2787f8d56ed664d21
 ```
 [Disponibilidade das versões](https://github.com/nimec77/teleshelf-pro/releases) ·
 [Teste, compra ou restauração](https://t.me/TeleShelfProBot?start=trial)
@@ -128,7 +132,7 @@ for utilizável (talvez com um mouse), instale-o no celular e na TV. Conecte amb
 à mesma rede local. No celular, baixe o APK em **Releases → Assets**, envie
 o arquivo pelo LocalSend e aceite na TV. Abra o APK no LocalSend ou no gerenciador
 de arquivos da TV, permita a instalação por esse app e selecione **Instalar**.
-Também é possível salvar o [documento APK oficial no Telegram](https://t.me/teleshelf_pro/37).
+Também é possível salvar o [documento APK oficial no Telegram](https://t.me/teleshelf_pro/38).
 O envio do celular à TV usando apenas o controle não foi verificado; pode exigir um mouse.
 Usuários de iPhone devem baixar diretamente pelo Downloader na TV.
 
