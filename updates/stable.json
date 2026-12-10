@@ -8,27 +8,23 @@
     "minSdk": 26,
     "notes": {
       "en": [
-        "Channel and group rows keep their order while you browse Home. Back returns to the video you opened or the one that took its place.",
-        "If Hide watched removes the last video in the row, More still opens the channel or group."
+        "Connection options now has a globe icon, distinct from the Settings sliders."
       ],
       "es-419": [
-        "Los canales y grupos conservan su orden en la pantalla de inicio. Atr\u00e1s te lleva al video que abriste o al que qued\u00f3 en su lugar.",
-        "Si al ocultar los videos vistos la fila queda vac\u00eda, la tarjeta M\u00e1s te permite abrir el canal o grupo."
+        "Opciones de conexi\u00f3n ahora tiene un icono de globo, distinto del icono de ajustes."
       ],
       "pt-BR": [
-        "Os canais e grupos mant\u00eam a ordem na tela inicial. Voltar leva ao v\u00eddeo que voc\u00ea abriu ou ao que passou a ocupar o mesmo lugar.",
-        "Se a op\u00e7\u00e3o de ocultar v\u00eddeos assistidos esvaziar a fileira, o cart\u00e3o Mais ainda abre o canal ou grupo."
+        "As op\u00e7\u00f5es de conex\u00e3o agora t\u00eam um \u00edcone de globo, diferente do \u00edcone de configura\u00e7\u00f5es."
       ],
       "ru": [
-        "\u041a\u0430\u043d\u0430\u043b\u044b \u0438 \u0433\u0440\u0443\u043f\u043f\u044b \u043d\u0430 \u0433\u043b\u0430\u0432\u043d\u043e\u043c \u044d\u043a\u0440\u0430\u043d\u0435 \u0441\u043e\u0445\u0440\u0430\u043d\u044f\u044e\u0442 \u043f\u043e\u0440\u044f\u0434\u043e\u043a. \u041a\u043d\u043e\u043f\u043a\u0430 \u00ab\u041d\u0430\u0437\u0430\u0434\u00bb \u0432\u043e\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u043a \u0432\u044b\u0431\u0440\u0430\u043d\u043d\u043e\u043c\u0443 \u0432\u0438\u0434\u0435\u043e \u0438\u043b\u0438 \u043a \u0442\u043e\u043c\u0443, \u043a\u043e\u0442\u043e\u0440\u043e\u0435 \u0437\u0430\u043d\u044f\u043b\u043e \u0435\u0433\u043e \u043c\u0435\u0441\u0442\u043e.",
-        "\u0415\u0441\u043b\u0438 \u0441\u043a\u0440\u044b\u0442\u0438\u0435 \u043f\u0440\u043e\u0441\u043c\u043e\u0442\u0440\u0435\u043d\u043d\u044b\u0445 \u0432\u0438\u0434\u0435\u043e \u043e\u0441\u0442\u0430\u0432\u0438\u043b\u043e \u0440\u044f\u0434 \u043f\u0443\u0441\u0442\u044b\u043c, \u043a\u043d\u043e\u043f\u043a\u0430 \u00ab\u0415\u0449\u0451\u00bb \u043f\u043e\u0437\u0432\u043e\u043b\u044f\u0435\u0442 \u043e\u0442\u043a\u0440\u044b\u0442\u044c \u043a\u0430\u043d\u0430\u043b \u0438\u043b\u0438 \u0433\u0440\u0443\u043f\u043f\u0443."
+        "\u0423 \u043f\u0443\u043d\u043a\u0442\u0430 \u00ab\u041f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u044b \u0441\u043e\u0435\u0434\u0438\u043d\u0435\u043d\u0438\u044f\u00bb \u0442\u0435\u043f\u0435\u0440\u044c \u0437\u043d\u0430\u0447\u043e\u043a \u0433\u043b\u043e\u0431\u0443\u0441\u0430, \u043e\u0442\u043b\u0438\u0447\u043d\u044b\u0439 \u043e\u0442 \u0437\u043d\u0430\u0447\u043a\u0430 \u043d\u0430\u0441\u0442\u0440\u043e\u0435\u043a."
       ]
     },
-    "sha256": "17cdf997ea91f1a4bdb113b8ec80ce5e53ae97e29c50b1c2787f8d56ed664d21",
+    "sha256": "8e4c029ea1681b3e1e89f0bd338c738598163527d07fa1dfa227fdd431ffbf06",
     "sizeBytes": 52786746,
-    "tag": "v0.67.0",
-    "versionCode": 102,
-    "versionName": "0.67.0"
+    "tag": "v0.67.1",
+    "versionCode": 103,
+    "versionName": "0.67.1"
   },
   "schemaVersion": 1
 }

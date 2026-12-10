@@ -2,6 +2,10 @@
 
 # TeleShelf Pro
 
+**Distinct menu icons (0.67.1)**
+
+Connection options now has a globe icon, distinct from the Settings sliders.
+
 **Returning to a channel (0.67.0)**
 
 Channel and group rows keep their order while you browse Home. Back returns to the video you opened or the one that took its place. If Hide watched removes the last video in the row, More still opens the channel or group.
@@ -73,11 +77,11 @@ save something for later, and control everything with your TV remote.
 
 **Comment focus (0.62.3):** Focused comments keep their complete selection border visible, including the first and last comments and rows reached by scrolling.
 
-**[Download TeleShelf Pro 0.67.0 · build 102](https://github.com/nimec77/teleshelf-pro/releases/latest/download/teleshelf-pro.apk)** · **Downloader code: 6320340**
+**[Download TeleShelf Pro 0.67.1 · build 103](https://github.com/nimec77/teleshelf-pro/releases/latest/download/teleshelf-pro.apk)** · **Downloader code: 6320340**
 
 APK SHA-256:
 ```text
-17cdf997ea91f1a4bdb113b8ec80ce5e53ae97e29c50b1c2787f8d56ed664d21
+8e4c029ea1681b3e1e89f0bd338c738598163527d07fa1dfa227fdd431ffbf06
 ```
 
 **[How to install on your TV](#install-and-sign-in)** · [Check APK availability](https://github.com/nimec77/teleshelf-pro/releases)
@@ -171,7 +175,7 @@ Use this alternative only if [LocalSend](https://localsend.org/download) is
 available and usable on your TV (a mouse may be needed):
 
 1. On the phone, open the official Releases page and download the `.apk`
-   from **Assets**, or save the [official Telegram APK document](https://t.me/teleshelf_pro/38).
+   from **Assets**, or save the [official Telegram APK document](https://t.me/teleshelf_pro/39).
 2. Open LocalSend on the Android phone and TV, connected to the same local
    Wi-Fi/network. On the phone, select the APK and send it to the TV; accept
    the transfer on the TV.
