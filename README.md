@@ -2,6 +2,10 @@
 
 # TeleShelf Pro
 
+**Telegram and crash reporting updates (0.67.2)**
+
+Telegram connections now use TDLib 1.8.71 and OpenSSL 3.5.10, a security update. Optional crash reporting includes a fix for a recurring startup crash caused by invalid cached settings. The libraries that display TV shelves and load thumbnails have been updated.
+
 **Distinct menu icons (0.67.1)**
 
 Connection options now has a globe icon, distinct from the Settings sliders.
@@ -77,11 +81,11 @@ save something for later, and control everything with your TV remote.
 
 **Comment focus (0.62.3):** Focused comments keep their complete selection border visible, including the first and last comments and rows reached by scrolling.
 
-**[Download TeleShelf Pro 0.67.1 · build 103](https://github.com/nimec77/teleshelf-pro/releases/latest/download/teleshelf-pro.apk)** · **Downloader code: 6320340**
+**[Download TeleShelf Pro 0.67.2 · build 104](https://github.com/nimec77/teleshelf-pro/releases/latest/download/teleshelf-pro.apk)** · **Downloader code: 6320340**
 
 APK SHA-256:
 ```text
-8e4c029ea1681b3e1e89f0bd338c738598163527d07fa1dfa227fdd431ffbf06
+a7306034421d68d07adf0f14d4238bc78d17dde8732d47243592a2174364750e
 ```
 
 **[How to install on your TV](#install-and-sign-in)** · [Check APK availability](https://github.com/nimec77/teleshelf-pro/releases)
@@ -175,7 +179,7 @@ Use this alternative only if [LocalSend](https://localsend.org/download) is
 available and usable on your TV (a mouse may be needed):
 
 1. On the phone, open the official Releases page and download the `.apk`
-   from **Assets**, or save the [official Telegram APK document](https://t.me/teleshelf_pro/39).
+   from **Assets**, or save the [official Telegram APK document](https://t.me/teleshelf_pro/40).
 2. Open LocalSend on the Android phone and TV, connected to the same local
    Wi-Fi/network. On the phone, select the APK and send it to the TV; accept
    the transfer on the TV.

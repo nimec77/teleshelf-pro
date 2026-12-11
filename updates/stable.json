@@ -8,23 +8,31 @@
     "minSdk": 26,
     "notes": {
       "en": [
-        "Connection options now has a globe icon, distinct from the Settings sliders."
+        "Telegram connections now use TDLib 1.8.71 and OpenSSL 3.5.10, a security update.",
+        "Optional crash reporting includes a fix for a recurring startup crash caused by invalid cached settings.",
+        "The libraries that display TV shelves and load thumbnails have been updated."
       ],
       "es-419": [
-        "Opciones de conexi\u00f3n ahora tiene un icono de globo, distinto del icono de ajustes."
+        "La conexi\u00f3n con Telegram ahora usa TDLib 1.8.71 y OpenSSL 3.5.10, que incluye correcciones de seguridad.",
+        "Los informes de fallos opcionales incluyen una correcci\u00f3n para un fallo de inicio que pod\u00eda repetirse si la configuraci\u00f3n en cach\u00e9 era inv\u00e1lida.",
+        "Se actualizaron las bibliotecas que muestran los estantes de videos en la TV y cargan las miniaturas."
       ],
       "pt-BR": [
-        "As op\u00e7\u00f5es de conex\u00e3o agora t\u00eam um \u00edcone de globo, diferente do \u00edcone de configura\u00e7\u00f5es."
+        "A conex\u00e3o com o Telegram agora usa a TDLib 1.8.71 e o OpenSSL 3.5.10, que inclui corre\u00e7\u00f5es de seguran\u00e7a.",
+        "Os relat\u00f3rios opcionais de falhas receberam uma corre\u00e7\u00e3o para uma falha de inicializa\u00e7\u00e3o que podia se repetir quando as configura\u00e7\u00f5es em cache eram inv\u00e1lidas.",
+        "As bibliotecas que exibem as prateleiras de v\u00eddeos na TV e carregam as miniaturas foram atualizadas."
       ],
       "ru": [
-        "\u0423 \u043f\u0443\u043d\u043a\u0442\u0430 \u00ab\u041f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u044b \u0441\u043e\u0435\u0434\u0438\u043d\u0435\u043d\u0438\u044f\u00bb \u0442\u0435\u043f\u0435\u0440\u044c \u0437\u043d\u0430\u0447\u043e\u043a \u0433\u043b\u043e\u0431\u0443\u0441\u0430, \u043e\u0442\u043b\u0438\u0447\u043d\u044b\u0439 \u043e\u0442 \u0437\u043d\u0430\u0447\u043a\u0430 \u043d\u0430\u0441\u0442\u0440\u043e\u0435\u043a."
+        "\u0414\u043b\u044f \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u044f \u043a Telegram \u0442\u0435\u043f\u0435\u0440\u044c \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044e\u0442\u0441\u044f TDLib 1.8.71 \u0438 OpenSSL 3.5.10 \u0441 \u0438\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f\u043c\u0438 \u0431\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438.",
+        "\u0418\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0430 \u043e\u0448\u0438\u0431\u043a\u0430 \u0432 \u0441\u0438\u0441\u0442\u0435\u043c\u0435 \u0434\u043e\u0431\u0440\u043e\u0432\u043e\u043b\u044c\u043d\u043e\u0439 \u043e\u0442\u043f\u0440\u0430\u0432\u043a\u0438 \u043e\u0442\u0447\u0451\u0442\u043e\u0432 \u043e \u0441\u0431\u043e\u044f\u0445. \u041f\u043e\u0432\u0440\u0435\u0436\u0434\u0451\u043d\u043d\u044b\u0435 \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438 \u0432 \u043a\u044d\u0448\u0435 \u043c\u043e\u0433\u043b\u0438 \u043f\u0440\u0438\u0432\u043e\u0434\u0438\u0442\u044c \u043a \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u044b\u043c \u0441\u0431\u043e\u044f\u043c \u043f\u0440\u0438 \u0437\u0430\u043f\u0443\u0441\u043a\u0435.",
+        "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u044b \u0431\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0438, \u043a\u043e\u0442\u043e\u0440\u044b\u0435 \u043e\u0442\u043e\u0431\u0440\u0430\u0436\u0430\u044e\u0442 \u0432\u0438\u0434\u0435\u043e\u043f\u043e\u043b\u043a\u0438 \u043d\u0430 \u0422\u0412 \u0438 \u0437\u0430\u0433\u0440\u0443\u0436\u0430\u044e\u0442 \u043c\u0438\u043d\u0438\u0430\u0442\u044e\u0440\u044b."
       ]
     },
-    "sha256": "8e4c029ea1681b3e1e89f0bd338c738598163527d07fa1dfa227fdd431ffbf06",
-    "sizeBytes": 52786746,
-    "tag": "v0.67.1",
-    "versionCode": 103,
-    "versionName": "0.67.1"
+    "sha256": "a7306034421d68d07adf0f14d4238bc78d17dde8732d47243592a2174364750e",
+    "sizeBytes": 44145589,
+    "tag": "v0.67.2",
+    "versionCode": 104,
+    "versionName": "0.67.2"
   },
   "schemaVersion": 1
 }
