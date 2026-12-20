@@ -2,6 +2,10 @@
 
 # TeleShelf Pro
 
+**Playback, feed and sync fixes (0.67.4)**
+
+New videos no longer disappear when your feed refreshes. Channels and groups you join during the refresh are included too. If your TV can’t load your playback position, you can retry or go back without losing your place. Turning off sync now stops a sync already in progress. TeleShelf avoids rewriting large, unchanged backups in Saved Messages.
+
 **Watch Next thumbnail cleanup (0.67.3)**
 
 When you sign out, TeleShelf now keeps removing Watch Next thumbnails from your TV even if one file can’t be deleted.
@@ -85,11 +89,11 @@ save something for later, and control everything with your TV remote.
 
 **Comment focus (0.62.3):** Focused comments keep their complete selection border visible, including the first and last comments and rows reached by scrolling.
 
-**[Download TeleShelf Pro 0.67.3 · build 105](https://github.com/nimec77/teleshelf-pro/releases/latest/download/teleshelf-pro.apk)** · **Downloader code: 6320340**
+**[Download TeleShelf Pro 0.67.4 · build 106](https://github.com/nimec77/teleshelf-pro/releases/latest/download/teleshelf-pro.apk)** · **Downloader code: 6320340**
 
 APK SHA-256:
 ```text
-be140cabe5cf10b0798177deff64038de7e3388d5b4488f9165a114bb6d177fd
+b56470e0cf821a90e0756d2904d5b8fd70e365598fd277cf4869bd9fded72810
 ```
 
 **[How to install on your TV](#install-and-sign-in)** · [Check APK availability](https://github.com/nimec77/teleshelf-pro/releases)
@@ -183,7 +187,7 @@ Use this alternative only if [LocalSend](https://localsend.org/download) is
 available and usable on your TV (a mouse may be needed):
 
 1. On the phone, open the official Releases page and download the `.apk`
-   from **Assets**, or save the [official Telegram APK document](https://t.me/teleshelf_pro/41).
+   from **Assets**, or save the [official Telegram APK document](https://t.me/teleshelf_pro/42).
 2. Open LocalSend on the Android phone and TV, connected to the same local
    Wi-Fi/network. On the phone, select the APK and send it to the TV; accept
    the transfer on the TV.
