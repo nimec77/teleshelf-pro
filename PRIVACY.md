@@ -1,6 +1,6 @@
 # TeleShelf Privacy Policy
 
-**Version 3 · Applies to releases that include in-app agreement version 4.**
+**Version 4 · 20 December 2026 · Applies to the purchase recovery update with in-app agreement version 4.**
 
 [Policy archive](https://github.com/nimec77/teleshelf-pro/tree/main/privacy).
 
@@ -128,7 +128,8 @@ The Pro bot runs on Cloudflare Workers and stores:
 |---|---|---|
 | D1 trial ledger | Telegram user ID, first trial start and fixed expiry | Restore the same trial across TVs/reinstalls. Kept while the service operates; the trial row is deleted on a verified account-erasure request. |
 | KV user record | Telegram user ID, access type, payment identifier, Stars amount, purchase/issue time, bot language, license-message ID and delivery time, grant flag and refund time where applicable | Deliver/restore access, handle refunds and retry delivery. Kept while the service operates to restore permanent access and handle refunds. Verified erasure requests are handled manually after explaining the effect on restore. |
-| KV charge record | Telegram payment identifier and payer's Telegram user ID | Recognize handled payment updates. Kept while the service operates and included in verified purchase-record erasure requests. |
+| KV charge record | Telegram payment identifier, payer's Telegram user ID and, for newer records, a copy of the purchase, delivery and refund information above | Recognize handled payment updates. Kept while the service operates and included in verified purchase-record erasure requests. |
+| D1 purchase journal | Telegram user ID, payment identifier, order of processing and delivery or refund status. While delivery is unresolved, it can also hold the purchase information above and the preceding record. | Prevent repeat checkout and recover interrupted delivery. The bot clears recovery copies when the entry settles. The journal is kept while the service operates and included in verified purchase-record erasure requests. |
 
 These stores hold no media or channel-content catalog. Your bot conversation,
 invoices and signed messages also exist in Telegram. Deleting a message or
